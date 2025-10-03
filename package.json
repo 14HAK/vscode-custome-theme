@@ -1,0 +1,161 @@
+{
+	"name": "monokai-custom",
+	"displayName": "monokai-custom",
+	"description": "✨ Professional dark & light theme + icon pack, from the author of the original Monokai color scheme. local custom monokai pro.",
+	"publisher": "dulon",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.104.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "monokai-custom",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Pro.json"
+			},
+			{
+				"label": "monokai-custom (Filter Octagon)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Pro (Filter Octagon).json"
+			},
+			{
+				"label": "monokai-custom (Filter Ristretto)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Pro (Filter Ristretto).json"
+			},
+			{
+				"label": "monokai-custom (Filter Spectrum)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Pro (Filter Spectrum).json"
+			},
+			{
+				"label": "monokai-custom (Filter Machine)",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Pro (Filter Machine).json"
+			},
+			{
+				"label": "monokai-custom Light",
+				"uiTheme": "vs",
+				"path": "./themes/Monokai Pro Light.json"
+			},
+			{
+				"label": "monokai-custom Light (Filter Sun)",
+				"uiTheme": "vs",
+				"path": "./themes/Monokai Pro Light (Filter Sun).json"
+			},
+			{
+				"label": "monokai-custom Classic",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Monokai Classic.json"
+			}
+		],
+		"iconThemes": [
+			{
+				"label": "monokai-custom Icons",
+				"id": "monokai-custom-icons",
+				"path": "./icon-themes/Monokai Pro icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Monochrome Icons",
+				"id": "monokai-custom-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Octagon) Icons",
+				"id": "monokai-custom-filter-octagon-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Octagon) icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Octagon) Monochrome Icons",
+				"id": "monokai-custom-filter-octagon-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Octagon) monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Ristretto) Icons",
+				"id": "monokai-custom-filter-ristretto-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Ristretto) icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Ristretto) Monochrome Icons",
+				"id": "monokai-custom-filter-ristretto-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Ristretto) monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Spectrum) Icons",
+				"id": "monokai-custom-filter-spectrum-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Spectrum) icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Spectrum) Monochrome Icons",
+				"id": "monokai-custom-filter-spectrum-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Spectrum) monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Machine) Icons",
+				"id": "monokai-custom-filter-machine-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Machine) icon-theme.json"
+			},
+			{
+				"label": "monokai-custom (Filter Machine) Monochrome Icons",
+				"id": "monokai-custom-filter-machine-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro (Filter Machine) monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Light Icons",
+				"id": "monokai-custom-light-icons",
+				"path": "./icon-themes/Monokai Pro Light icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Light Monochrome Icons",
+				"id": "monokai-custom-light-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro Light monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Light (Filter Sun) Icons",
+				"id": "monokai-custom-light-filter-sun-icons",
+				"path": "./icon-themes/Monokai Pro Light (Filter Sun) icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Light (Filter Sun) Monochrome Icons",
+				"id": "monokai-custom-light-filter-sun-monochrome-icons",
+				"path": "./icon-themes/Monokai Pro Light (Filter Sun) monochrome icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Classic Icons",
+				"id": "monokai-custom-classic-icons",
+				"path": "./icon-themes/Monokai Classic icon-theme.json"
+			},
+			{
+				"label": "monokai-custom Classic Monochrome Icons",
+				"id": "monokai-custom-classic-monochrome-icons",
+				"path": "./icon-themes/Monokai Classic monochrome icon-theme.json"
+			}
+		]
+	},
+	"extensionKind": [
+		"ui",
+		"workspace"
+	],
+	"galleryBanner": {
+		"color": "#fdf9f3",
+		"theme": "light"
+	},
+	"icon": "icon.png",
+	"keywords": [
+		"beautiful functionality",
+		"focus",
+		"icons",
+		"dark",
+		"light"
+	],
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"main": "./out/extension.js",
+	"browser": "./out/extension-browser.js",
+	"qna": false
+}
